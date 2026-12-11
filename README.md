@@ -49,13 +49,7 @@ Focado em construir sistemas práticos com boa arquitetura, evoluindo projetos p
 ### Contato
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/gustavojpdp/" target="_blank">
-    <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-111827?style=for-the-badge&logo=linkedin&logoColor=60A5FA" alt="LinkedIn" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="mailto:gustavo.jpp05@gmail.com">
-    <img src="https://img.shields.io/badge/gustavo.jpp05%40gmail.com-111827?style=for-the-badge&logo=gmail&logoColor=60A5FA" alt="Email" />
-  </a>
+  <a href="https://www.linkedin.com/in/gustavojpdp/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-111827?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzYwQTVGQSI%2BPHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMwLS45My0uNzUtMS42OS0xLjY4LTEuNjlhMS42OSAxLjY5IDAgMCAwLTEuNjkgMS42OWMwIC45My43NiAxLjY4IDEuNjkgMS42OG0xLjM5IDkuOTR2LTguMzdINS41djguMzdoMi43N3oiLz48L3N2Zz4%3D" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="mailto:gustavo.jpp05@gmail.com"><img src="https://img.shields.io/badge/gustavo.jpp05%40gmail.com-111827?style=for-the-badge&logo=gmail&logoColor=60A5FA" alt="Email" /></a>
 </p>
 
 ---
