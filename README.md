@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e293b,100:2563eb&height=175&section=header&text=Gustavo%20Jos%C3%A9&fontSize=42&fontColor=f8fafc&fontAlignY=38&desc=Software%20Developer%20%7C%20Full-Stack%20%26%20Applied%20AI&descAlignY=62&descSize=16&animation=fadeIn" width="100%" alt="Banner Gustavo José" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:2563eb&height=175&section=header&text=Gustavo%20Jos%C3%A9&fontSize=42&fontColor=f8fafc&fontAlignY=38&desc=Software%20Developer%20%7C%20Full-Stack%20%E2%80%A2%20Applied%20AI&descAlignY=62&descSize=16&animation=fadeIn" width="100%" alt="Banner Gustavo José" />
 </p>
 
 <p align="center">
@@ -50,8 +50,9 @@ Focado em construir sistemas práticos com boa arquitetura, evoluindo projetos p
 
 <p align="center">
   <a href="https://www.linkedin.com/in/gustavojpdp/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-111827?style=for-the-badge&logo=linkedin&logoColor=60A5FA" alt="LinkedIn" />
+    <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-111827?style=for-the-badge&logo=linkedin&logoColor=60A5FA" alt="LinkedIn" />
   </a>
+  &nbsp;&nbsp;
   <a href="mailto:gustavo.jpp05@gmail.com">
     <img src="https://img.shields.io/badge/gustavo.jpp05%40gmail.com-111827?style=for-the-badge&logo=gmail&logoColor=60A5FA" alt="Email" />
   </a>
